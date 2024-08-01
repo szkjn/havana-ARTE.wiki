@@ -1,0 +1,1 @@
+Déplacer le fichier compressé sur le Bureau.
