@@ -2,10 +2,6 @@
 
 - [Introduction](https://github.com/szkjn/havana-ARTE/wiki)
 
-**Installation sur Windows**
+**Procédures d'installation**
 
--
-
-**Installation sur MacOS**
-
--
+- [Windows](https://github.com/szkjn/havana-ARTE/wiki/Proc%C3%A9dure-d'installation-sur-Windows)
