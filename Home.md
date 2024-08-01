@@ -1,7 +1,9 @@
-Bienvenu au wiki **havana ARTE**!
+Bienvenue sur le wiki **havana ARTE**.
 
 Ce wiki contient les informations suivantes :
 
-- Procédure d'installation
+- Procédures d'installation
+  - Windows
+  - MacOS
 - Procédure d'utilisation
 - Tips & tricks
