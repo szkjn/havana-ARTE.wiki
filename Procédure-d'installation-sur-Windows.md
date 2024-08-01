@@ -14,3 +14,12 @@ Veuillez suivre les étapes suivantes:
    3. Tapez "variable" dans la barre de recherche de votre poste Windows
    4. Cliquez **Ouvrir** (**Open**) en sélectionnant **Modifier les variables d'environnement système** (**Edit the system environment variables**). ![image](https://github.com/user-attachments/assets/87a316ef-f889-4050-835b-c30a566229dc)
    5. 
+
+
+
+![image](https://github.com/user-attachments/assets/3918a551-d3fe-4e91-a60c-5e3d127cdda3)
+![image](https://github.com/user-attachments/assets/6a698dbd-4e7f-4b59-88a9-1ce2c538b72f)
+![image](https://github.com/user-attachments/assets/aa699235-5db8-4f84-861e-cedb89f56c80)
+
+
+
