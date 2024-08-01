@@ -11,7 +11,7 @@ Veuillez suivre les étapes suivantes:
 
    1. Récupérer la clef API qui vous a été assignée par l'administrateur OpenAI.
    2. Copier-coller la clef API sur un bloc-notes.
-   3. Tapez "variable" dans la barre de recherche de votre poste Windows
+   3. Tapez "variable" dans la barre de recherche de votre poste Windows.
    4. Cliquez **Ouvrir** (**Open**) en sélectionnant **Modifier les variables d'environnement système** (**Edit the system environment variables**).
       ![image](https://github.com/user-attachments/assets/87a316ef-f889-4050-835b-c30a566229dc)
    5. Dans la fenêtre **Propriétés Système** (**System Properties**), cliquer sur **Variables d'environnement** (**Environment Variables**).
