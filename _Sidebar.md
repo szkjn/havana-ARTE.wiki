@@ -1,6 +1,6 @@
 **Wiki**
 
-- [Introduction](https://github.com/szkjn/havana-ARTE/wiki)
+- [Home](https://github.com/szkjn/havana-ARTE/wiki)
 
 **Procédures d'installation**
 
