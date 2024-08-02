@@ -1,8 +1,6 @@
-Bienvenue au Manuel d'utilisation sur **Windows**.
+Assurez-vous d'avoir effectuer les étapes de configuration spécifiées dans la [Procédure d'installation sur Windows](https://github.com/szkjn/havana-ARTE/wiki/Proc%C3%A9dure-d'installation-sur-Windows) avant de passer à la suite.
 
 Pour une utilisation sur **MacOS**, se référer au [Manuel d'utilisation sur MacOS](https://github.com/szkjn/havana-ARTE/wiki/Manuel-d'utilisation-sur-MacOS).
-
-Assurez-vous d'avoir effectuer les étapes de configuration spécifiées dans la [Procédure d'installation sur Windows](https://github.com/szkjn/havana-ARTE/wiki/Proc%C3%A9dure-d'installation-sur-Windows) avant de passer à la suite.
 
 ## Première utilisation
 
