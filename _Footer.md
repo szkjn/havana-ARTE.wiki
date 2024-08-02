@@ -1,1 +1,1 @@
-Développé par Jun Suzuki
+Support: Jun Suzuki
