@@ -1,1 +1,1 @@
-**havana ARTE** > Assistant Références et Talents pour l'Emploi - Version 1.3 - Développé par Jun Suzuki
+**havana ARTE > Assistant Références et Talents pour l'Emploi** - Version 1.3 - Développé par Jun Suzuki
