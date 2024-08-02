@@ -5,5 +5,5 @@ Ce wiki contient les informations suivantes :
 - Procédures d'installation
   - Windows
   - MacOS
-- Procédure d'utilisation
+- Manuels d'utilisation
 - Tips & tricks

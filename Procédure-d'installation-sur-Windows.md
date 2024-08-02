@@ -5,7 +5,7 @@ L'utilisation du logiciel nécessite deux étapes préliminaires:
 
 Ce document vous guide pour l'installation sur **Windows**. Pour une installation sur **MacOS**, se référer à la [Procédure d'installation sur MacOS](https://github.com/szkjn/havana-ARTE/wiki/Proc%C3%A9dure-d'installation-sur-MacOS)
 
-Si vous avez déjà procéder à ces deux étapes, vous pouvez procéder à la [Procédure d'utilisation sur Windows](https://github.com/szkjn/havana-ARTE/wiki/Proc%C3%A9dure-d'utilisation-sur-Windows).
+Si vous avez déjà effectuer ces deux étapes, vous pouvez procéder au [Manuel d'utilisation sur Windows](https://github.com/szkjn/havana-ARTE/wiki/Manuel-d'utilisation-sur-Windows).
 
 ## Installation Python
 
@@ -46,4 +46,4 @@ Le logiciel nécessite une connexion à l'API OpenAI pour fonctionner. La connex
 
 ## Étape suivante
 
-Maintenant que vous avez installé Python et configuré votre clef API dans vos variables d'environnement, vous pouvez procéder à la [Procédure d'utilisation sur Windows](https://github.com/szkjn/havana-ARTE/wiki/Proc%C3%A9dure-d'utilisation-sur-Windows).
+Maintenant que vous avez installé Python et configuré votre clef API dans vos variables d'environnement, vous pouvez procéder au [Manuel d'utilisation sur Windows](https://github.com/szkjn/havana-ARTE/wiki/Manuel-d'utilisation-sur-Windows).
