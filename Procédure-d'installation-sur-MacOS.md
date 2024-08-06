@@ -9,17 +9,16 @@ Si vous avez déjà effectué ces deux étapes, vous pouvez procéder au [Manuel
 
 ## Installation Python
 
-Installer Python version 3.10.9 (disponible [ici](https://www.python.org/ftp/python/3.10.9/python-3.10.9-macos11.pkg)).
-
-1. Procéder à l'installation du fichier `python-3.10.9-macos11.pkg` téléchargé.
-2. Suivre les instructions d'installation. Assurez-vous que Python est correctement ajouté à votre PATH en ouvrant Terminal et en tapant `python3 --version` pour vérifier l'installation.
+1. Télécharger Python version 3.10.9 (disponible [ici](https://www.python.org/ftp/python/3.10.9/python-3.10.9-macos11.pkg)).
+2. Ouvrir le fichier `python-3.10.9-macos11.pkg` téléchargé et procéder à l'installation.
+3. Vous pouvez fermer la fenêtre `Python 3.10` qui s'ouvre automatiquement.
 
 ## Configuration de votre accès à l'API OpenAI.
 
 Le logiciel nécessite une connexion à l'API OpenAI pour fonctionner. La connexion doit se faire de manière sécurisée via une clef API propre à chaque utilisateur·ice. Cette clef API vous sera attribuée par l'administrateur OpenAI du Groupe Havana.
 
 1. Récupérer la clef API qui vous a été assignée par l'administrateur OpenAI.
-2. Copier-coller la clef API sur un bloc-notes.
+2. Copier-coller la clef API sur un fichier texte vierge.
 3. Ouvrir Terminal sur votre Mac.
 4. Ouvrir le fichier de profil de votre shell (généralement `.bash_profile`, `.zshrc` ou `.profile` selon le shell que vous utilisez). Pour `zsh`, utilisez `nano ~/.zshrc`.
 
@@ -30,10 +29,15 @@ Le logiciel nécessite une connexion à l'API OpenAI pour fonctionner. La connex
 5. Ajouter la ligne suivante au fichier pour définir la variable d'environnement :
 
    ```sh
-   export OPENAI_API_KEY_HAVANA=<InsérerClefAPI>
+   export OPENAI_API_KEY_HAVANA="<InsérerClefAPI>"
    ```
 
-6. Sauvegarder le fichier et quitter l'éditeur (Ctrl+X puis Y puis Entrée pour `nano`).
+    **ATTENTION**:
+
+    - Ne pas rajouter d'espace (whitespace).
+    - Ne pas oublier les guillemets doubles avant et après votre clef API.
+
+6. Sauvegarder le fichier et quitter l'éditeur en appuyant sur **Ctrl+X** puis **Y** puis **Entrée**.
 
 7. Charger les nouvelles configurations en tapant la commande suivante :
 
