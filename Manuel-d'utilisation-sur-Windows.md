@@ -4,10 +4,10 @@ Pour une utilisation sur **MacOS**, se référer au [Manuel d'utilisation sur Ma
 
 ## Première utilisation
 
-1. Récupérer le fichier compressé `havana ARTE.zip` qui vous a été fourni.
+1. Récupérer le fichier compressé `ARTE.zip` qui vous a été fourni.
 2. Déplacer le fichier sur votre Bureau.
 3. Extraire le contenu du fichier sur votre Bureau.
-4. Ouvrir le dossier `havana ARTE` que vous venez de décompresser et extraire.
+4. Ouvrir le dossier `ARTE` que vous venez de décompresser et extraire.
 5. Cliquer-droit sur le fichier `launch_software`, puis sélectionner **Créer un raccourci**.
 6. Déplacer le fichier `launch_software - Raccourci` que vous venez de créer sur votre Bureau, puis le renommer `Ouvrir havana ARTE`.
 7. Fermer les fenêtres ouvertes jusqu'ici. Dorénavant, vous n'aurez plus qu'à double-cliquer sur ce raccourci `Ouvrir havana ARTE` pour lancer le logiciel.
@@ -16,7 +16,7 @@ Pour une utilisation sur **MacOS**, se référer au [Manuel d'utilisation sur Ma
 9. Lors de la première utilisation, le logiciel installe les dépendances nécessaires à son bon fonctionnement. Cela peut prendre quelques minutes.
 10. Une fois les dépendances installées, l'interface graphique (GUI) du logiciel s'ouvre automatiquement: **le logiciel est prêt à l'usage**.
 11. Pour traiter un fichier, cliquer sur **Rechercher** ou glisser-déposer un fichier dans l'interface.
-12. Une fois que le fichier a été sélectionné/déposé, le traitement débute automatiquement. Le temps de traitement varie entre 30 et 60 secondes. Pendant ce temps, il est impossible d'interagir avec l'interface graphique.
+12. Une fois que le fichier a été sélectionné/déposé, le traitement débute automatiquement. Le temps de traitement varie entre 30 et 60 secondes. **Pendant ce temps, il est impossible d'interagir avec l'interface graphique**.
 13. Une fois le document traité, deux fenêtres s'ouvrent automatiquement:
    - Le document PDF initial
    - Le document DOCX généré
