@@ -10,12 +10,14 @@ Pour une utilisation sur **Windows**, se référer au [Manuel d'utilisation sur 
 4. Ouvrir le dossier `ARTE` que vous venez de décompresser et extraire. **Attention**, si le dossier ne s'appelle pas `ARTE`, le renommer ainsi.
 5. Paramétrer les autorisations du fichier exécutable:
    1. Ouvrir le Terminal sur votre Mac.
-   2. Autoriser l'exécution du fichier avec la commande suivante :
+   2. Configurer l'exécution du fichier avec les commandes suivantes :
       ```sh
-      chmod +x ~/Desktop/ARTE/run_macOS.command
+      chmod +x ~/Desktop/ARTE/run_ARTE_MacOS.command
+      tr -d '\r' < ~/Desktop/ARTE/run_ARTE_MacOS.command > ~/Desktop/ARTE/run_ARTE_MacOS.command
       ```
-6. Cliquer-droit sur le fichier `run_ARTE_macOS.co`, puis sélectionner **Créer un alias**.
-7. Déplacer le fichier `run_ARTE_macOS.sh alias` que vous venez de créer sur votre Bureau, puis le renommer `Ouvrir havana ARTE`.
+   3. Vous pouvez fermer le Terminal.
+6. Cliquer-droit sur le fichier `run_ARTE_MacOS.command`, puis sélectionner **Créer un alias**.
+7. Déplacer le fichier `run_ARTE_MacOS.command alias` que vous venez de créer sur votre Bureau, puis le renommer `Ouvrir havana ARTE`.
 8. Fermer les fenêtres ouvertes jusqu'ici. Dorénavant, vous n'aurez plus qu'à double-cliquer sur ce raccourci `Ouvrir havana ARTE` pour lancer le logiciel.
 
 9. Ouvrir le logiciel en double-cliquant sur `Ouvrir havana ARTE`.
