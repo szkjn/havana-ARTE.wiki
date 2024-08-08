@@ -15,12 +15,12 @@ Pour une utilisation sur **Windows**, se référer au [Manuel d'utilisation sur 
    ```
 5. Autoriser l'exécution du script :
    ```sh
-   chmod +x run_ARTE_MacOS.command
+   chmod +x run_ARTE_MacOS_Docker.command
    ```
 6. Exécuter le script :
 
    ```sh
-   ./run_ARTE_MacOS.command
+   ./run_ARTE_MacOS_Docker.command
    ```
 
    L'exécution du script déclenche les étapes suivantes :
