@@ -1,4 +1,4 @@
-L'utilisation du logiciel nécessite deux étapes préliminaires :
+L'utilisation du logiciel via une image **Docker** nécessite deux étapes préliminaires :
 
 1. L'installation de **Docker Desktop**
 2. La configuration de votre accès à l'API OpenAI
@@ -8,6 +8,8 @@ Ce document vous guide pour l'installation sur **MacOS (Docker)**. Pour une inst
 Si vous avez déjà effectué ces deux étapes, vous pouvez procéder au [Manuel d'utilisation sur MacOS](https://github.com/szkjn/havana-ARTE/wiki/Manuel-d'utilisation-sur-MacOS).
 
 ## Installation Docker Desktop
+
+### ATTENTION, **Docker** ne supporte que les versions macOS les plus récentes
 
 1. Télécharger la version de **Docker Desktop** correspondant à votre processeur MacOS [ici](https://docs.docker.com/desktop/install/mac-install/), et suivre les étapes indiquées dans la documentation officielle pour procéder à l'installation.
 
