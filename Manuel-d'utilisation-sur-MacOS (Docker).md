@@ -18,10 +18,13 @@ Pour une utilisation sur **Windows**, se référer au [Manuel d'utilisation sur 
    chmod +x run_ARTE_MacOS.command
    ```
 6. Exécuter le script :
+
    ```sh
    ./run_ARTE_MacOS.command
    ```
+
    L'exécution du script déclenche les étapes suivantes :
+
    1. Chargement de l'image Docker (`arte_image.tar`)
    2. Création des dossiers `input` et `output`
    3. Création de l'environnement Python et installation des dépendances

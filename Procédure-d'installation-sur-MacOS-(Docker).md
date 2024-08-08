@@ -34,10 +34,10 @@ Le logiciel nécessite une connexion à l'API OpenAI pour fonctionner. La connex
    export OPENAI_API_KEY_HAVANA="<InsérerClefAPI>"
    ```
 
-    **ATTENTION**:
+   **ATTENTION**:
 
-    - Ne pas rajouter d'espace (whitespace).
-    - Ne pas oublier les guillemets doubles avant et après votre clef API.
+   - Ne pas rajouter d'espace (whitespace).
+   - Ne pas oublier les guillemets doubles avant et après votre clef API.
 
 6. Sauvegarder le fichier et quitter l'éditeur en appuyant sur **Ctrl+X** puis **Y** puis **Entrée**.
 
@@ -55,4 +55,4 @@ Le logiciel nécessite une connexion à l'API OpenAI pour fonctionner. La connex
 
 ## Étape suivante
 
-Maintenant que vous avez installé Python et configuré votre clef API dans vos variables d'environnement, vous pouvez procéder au [Manuel d'utilisation sur MacOS](https://github.com/szkjn/havana-ARTE/wiki/Manuel-d'utilisation-sur-MacOS).
+Maintenant que vous avez installé Python et configuré votre clef API dans vos variables d'environnement, vous pouvez procéder au [Manuel d'utilisation sur MacOS (Docker)](<https://github.com/szkjn/havana-ARTE/wiki/Manuel-d'utilisation-sur-MacOS-(Docker)>).
