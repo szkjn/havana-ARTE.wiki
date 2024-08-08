@@ -11,6 +11,8 @@ Si vous avez déjà effectué ces deux étapes, vous pouvez procéder au [Manuel
 
 ### ATTENTION, **Docker** ne supporte que les versions macOS les plus récentes
 
+![image](https://github.com/user-attachments/assets/2328d57b-223e-4851-97a7-76fa6d8aa2e8)
+
 1. Télécharger la version de **Docker Desktop** correspondant à votre processeur MacOS [ici](https://docs.docker.com/desktop/install/mac-install/), et suivre les étapes indiquées dans la documentation officielle pour procéder à l'installation.
 
 ## Configuration de votre accès à l'API OpenAI.
