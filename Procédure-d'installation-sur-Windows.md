@@ -28,7 +28,7 @@ Le logiciel nécessite une connexion à l'API OpenAI pour fonctionner. La connex
 
     ![image](https://github.com/user-attachments/assets/3918a551-d3fe-4e91-a60c-5e3d127cdda3)
 
-6.  Dans les variables utilisateur (user variables), cliquez sur **Nouveau** (**New**).
+6.  Dans les variables utilisateur (user variables), cliquez sur **Nouvelle** (**New**).
 
     ![image](https://github.com/user-attachments/assets/6a698dbd-4e7f-4b59-88a9-1ce2c538b72f)
 
