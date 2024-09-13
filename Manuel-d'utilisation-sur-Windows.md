@@ -8,8 +8,8 @@ Pour une utilisation sur **MacOS**, se référer au [Manuel d'utilisation sur Ma
 2. Déplacer le fichier sur votre Bureau.
 3. Extraire le contenu du fichier sur votre Bureau.
 4. Ouvrir le dossier `ARTE` que vous venez de décompresser et extraire.
-5. Cliquer-droit sur le fichier `launch_ARTE`, puis sélectionner **Créer un raccourci**.
-6. Déplacer le fichier `launch_ARTE - Raccourci` que vous venez de créer sur votre Bureau, puis le renommer `Ouvrir havana ARTE`.
+5. Cliquer-droit sur le fichier `run_ARTE_Windows`, puis sélectionner **Créer un raccourci**.
+6. Déplacer le fichier `run_ARTE_Windows- Raccourci` que vous venez de créer sur votre Bureau, puis le renommer `Ouvrir havana ARTE`.
 7. Fermer les fenêtres ouvertes jusqu'ici. Dorénavant, vous n'aurez plus qu'à double-cliquer sur ce raccourci `Ouvrir havana ARTE` pour lancer le logiciel.
 
 8. Ouvrir le logiciel en double-cliquant sur `Ouvrir havana ARTE`.
