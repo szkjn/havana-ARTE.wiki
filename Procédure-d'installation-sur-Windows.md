@@ -11,7 +11,7 @@ Si vous avez déjà effectuer ces deux étapes, vous pouvez procéder au [Manuel
 
 1. Télécharger Python version 3.10.9 (disponible [ici](https://www.python.org/ftp/python/3.10.9/python-3.10.9-amd64.exe)).
 2. Ouvrir le fichier `python-3.10.9-amd64.exe` téléchargé et procéder à l'installation.
-3. Cocher la case **Add Python to PATH** ou **Ajoutez Python au chemin d'accès (PATH)** afin d'ajouter automatiquement l'exécutable Python à la variable PATH de votre OS.
+3. **ATTENTION:** Cocher la case **Add Python to PATH** ou **Ajoutez Python au chemin d'accès (PATH)** afin d'ajouter automatiquement l'exécutable Python à la variable PATH de votre OS.
 
 ## Configuration de votre accès à l'API OpenAI.
 
